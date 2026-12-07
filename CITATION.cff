@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it.
+title: "reranker-research: listwise LLM reranking with DSPy on BEIR"
+authors:
+  - family-names: Sánchez Moreno
+    given-names: Javier
+url: https://github.com/Javier-Morenosa/reranker-research
+repository-code: https://github.com/Javier-Morenosa/reranker-research
+license: MIT
+year: 2026
